@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 400px;
+    min-height: 420px;
+    background: #0b1120;
+    color: #f8fafc;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Header */
+
+.header {
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    padding: 24px 18px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.header p {
+    font-size: 13px;
+    color: #e0e7ff;
+}
+
+/* Main */
+
+main {
+    padding: 16px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+/* Section Header */
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#tabCount {
+    background: #6366f1;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Inputs */
+
+input {
+    width: 100%;
+    padding: 12px;
+    background: #1e293b;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    margin-bottom: 12px;
+}
+
+input:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 8px #a78bfa55;
+}
+
+input::placeholder {
+    color: #94a3b8;
+}
+
+/* Tab and Session Lists */
+
+#tabList,
+#sessionList {
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+.tab-item,
+.session-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 8px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    transition: background 0.2s;
+}
+
+.tab-item:hover,
+.session-item:hover {
+    background: #293548;
+}
+
+.tab-title {
+    flex: 1;
+    min-width: 0;
+    font-size: 13px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Website Icons */
+
+.tab-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.tab-title.switch-tab {
+    cursor: pointer;
+}
+
+.switch-tab:hover {
+    color: #a78bfa;
+}
+
+/* Buttons */
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+#saveSession {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #6366f1, #9333ea);
+    font-size: 14px;
+}
+
+#saveSession:hover {
+    background: #4f46e5;
+}
+
+.close-btn,
+.delete-btn {
+    background: #ef4444;
+    padding: 7px 10px;
+}
+
+.close-btn:hover,
+.delete-btn:hover {
+    background: #dc2626;
+}
+
+.restore-btn {
+    background: #16a34a;
+    padding: 7px 12px;
+}
+
+.restore-btn:hover {
+    background: #15803d;
+}
+
+/* Empty Message */
+
+.empty-message {
+    color: #94a3b8;
+    font-size: 13px;
+    text-align: center;
+    padding: 12px;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 10px;
+}

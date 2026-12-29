@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Tab Manager</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Smart Tab Manager</h1>
+        <p>Save, organize and restore your tabs</p>
+    </header>
+
+    <main>
+        <section>
+            <div class="section-header">
+                <h2>Open Tabs</h2>
+                <span id="tabCount">0</span>
+            </div>
+
+            <input
+                type="text"
+                id="searchTabs"
+                placeholder="Search open tabs..."
+            >
+
+            <div id="tabList"></div>
+        </section>
+
+        <section>
+            <h2>Save Session</h2>
+
+            <input
+                type="text"
+                id="sessionName"
+                placeholder="Enter session name"
+            >
+
+            <button id="saveSession">
+                Save Session
+            </button>
+        </section>
+
+        <section>
+            <h2>Saved Sessions</h2>
+            <div id="sessionList"></div>
+        </section>
+    </main>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>
